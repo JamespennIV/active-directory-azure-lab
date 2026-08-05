@@ -108,8 +108,8 @@ lab.local (Domain)
 - [x] Password, session, and removable-storage policies configured
 - [x] Common AD administrative actions practiced (reset, unlock, disable)
 - [x] Audit and verification queries run
-- [ ] Screenshots sanitized and uploaded
-- [ ] Lab documentation finalized
+- [x] Screenshots sanitized and uploaded
+- [x] Lab documentation finalized
 
 ---
 
@@ -130,3 +130,10 @@ All screenshots used in this repository should be sanitized before upload. Sensi
 ## Key Takeaway
 
 This project demonstrates a complete, portfolio-ready path from a bare Azure VM to a working Active Directory domain: infrastructure provisioning, domain promotion, departmental identity design, scripted account creation, and baseline Group Policy security — plus the routine administrative and audit tasks an IT support or systems administration role would actually be expected to perform on top of that environment.
+
+---
+
+## Video Walkthrough
+
+[Watch the full build on Loom](https://www.loom.com/share/5dc6b292fc0e4e8b8fa402c511bba211)
+
